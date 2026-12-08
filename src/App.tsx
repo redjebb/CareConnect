@@ -1,5 +1,5 @@
 /*
- * CareConnect - Платформа за Домашен Социален Патронаж
+ * Doorward - Платформа за Домашен Социален Патронаж
  * Copyright (C) 2026 Адам Биков , Реджеб Туджар
  *
  * This program is free software: you can redistribute it and/or modify
@@ -18,7 +18,7 @@
 
 
 /*
- * CareConnect - Платформа за Домашен Социален Патронаж
+ * Doorward - Платформа за Домашен Социален Патронаж
  * Copyright (C) 2026 Адам Биков, Реджеб Туджар
  */
 
@@ -28,7 +28,8 @@ import { Driver } from './types';
 import { getDriverById } from './services/driverService';
 import { FirebaseUser, getFriendlyErrorMessage, login, logout, subscribeToAuthState } from './services/authService';
 import { Routes, Route, useNavigate, Navigate } from 'react-router-dom';
-import { Mail, Lock, LogIn, ShieldCheck, AlertCircle, LayoutDashboard, Truck, ClipboardList } from 'lucide-react';
+import { Mail, Lock, LogIn, AlertCircle, LayoutDashboard, Truck, ClipboardList } from 'lucide-react';
+import BrandMark from './components/BrandMark';
 import ProtectedRoute from './components/ProtectedRoute';
 
 // Each role only downloads the code it needs.
@@ -173,12 +174,12 @@ function App() {
             <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-emerald-100/50 rounded-full blur-[120px]" />
             <div className="w-full max-w-6xl grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
               <div className="space-y-8 text-center lg:text-left">
-                <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-xl shadow-blue-200">
-                  <ShieldCheck className="w-7 h-7" />
+                <div className="inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-[#0E1A33] shadow-xl shadow-slate-300">
+                  <BrandMark className="w-12 h-12" />
                 </div>
                 <div>
                   <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-                    Добре дошли в <br/> <span className="text-blue-600">CareConnect</span>
+                    Добре дошли в <br/> <span className="text-[#C2410C]">Doorward</span>
                   </h1>
                 </div>
                 <div className="space-y-4 hidden sm:block">

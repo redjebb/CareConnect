@@ -212,7 +212,7 @@ export default function UserProfileModal({
         <body>
           <div class="header">
             <h2>МЕСЕЧЕН ОТЧЕТ ЗА ДОСТАВКА НА ХРАНА</h2>
-            <p>CareConnect • Период: ${reportPeriodLabel}</p>
+            <p>Doorward • Период: ${reportPeriodLabel}</p>
           </div>
           <div class="client-info">
             <div><strong>Клиент:</strong> ${entry?.name}</div>

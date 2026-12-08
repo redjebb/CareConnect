@@ -213,7 +213,7 @@ export default function AdminRegistryView({
               <h2 className="flex items-center gap-2 text-2xl font-black text-slate-900">
                 <Database className="w-6 h-6 text-blue-600" /> Централен регистър
               </h2>
-              <p className="mt-1 text-sm font-medium text-slate-500">Управление на всички клиенти в CareConnect</p>
+              <p className="mt-1 text-sm font-medium text-slate-500">Управление на всички клиенти в Doorward</p>
             </div>
             
             <div className="relative group">

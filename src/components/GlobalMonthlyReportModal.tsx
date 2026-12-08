@@ -99,7 +99,7 @@ export default function GlobalMonthlyReportModal({ isOpen, onClose, adminEmail }
           <div class="header-container">
             <div>
               <h1 class="header-title">Глобален Месечен Отчет</h1>
-              <p class="header-subtitle">CareConnect Logistics Platform</p>
+              <p class="header-subtitle">Doorward · домашен социален патронаж</p>
             </div>
             <div class="header-right">
               <p class="header-date">${reportPeriodLabel}</p>

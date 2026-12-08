@@ -1,5 +1,17 @@
 {
   "projects": {
     "default": "careconnect-d7bd7"
+  },
+  "targets": {
+    "careconnect-d7bd7": {
+      "hosting": {
+        "doorward": [
+          "doorward"
+        ],
+        "careconnect": [
+          "careconnect-d7bd7"
+        ]
+      }
+    }
   }
 }

@@ -1,5 +1,5 @@
 /*
- * CareConnect - Платформа за Домашен Социален Патронаж
+ * Doorward - Платформа за Домашен Социален Патронаж
  * Copyright (C) 2026 Адам Биков , Реджеб Туджар
  *
  * This program is free software: you can redistribute it and/or modify
@@ -105,7 +105,7 @@ export default function ActivateAccount() {
     <div className="flex min-h-screen items-center justify-center bg-slate-50 p-4">
       <div className="w-full max-w-md bg-white p-8 rounded-2xl shadow-xl border border-slate-100">
         <div className="mb-8">
-          <p className="text-blue-600 font-bold uppercase text-xs tracking-widest">CareConnect</p>
+          <p className="text-[#C2410C] font-bold uppercase text-xs tracking-widest">Doorward</p>
           <h2 className="text-3xl font-extrabold text-slate-900 mt-2">Активация</h2>
           <p className="text-slate-500 mt-2">
             Създайте парола за Вашия акаунт:<br/> 

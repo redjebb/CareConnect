@@ -1,5 +1,5 @@
 /*
- * CareConnect - Платформа за Домашен Социален Патронаж
+ * Doorward - Платформа за Домашен Социален Патронаж
  * Copyright (C) 2026 Адам Биков , Реджеб Туджар
  *
  * This program is free software: you can redistribute it and/or modify
@@ -723,7 +723,7 @@ if (targetAdminEmail) {
       <header className="mb-6">
           <div className="flex items-center justify-between">
             <div>
-              <p className="text-xs uppercase tracking-wide text-slate-400">CareConnect Driver</p>
+              <p className="text-xs uppercase tracking-wide text-slate-400">Doorward · шофьор</p>
               <h1 className="mt-1 text-2xl font-bold">Здравей, {currentDriver?.name || userEmail}</h1>
               {currentDriver?.routeArea ? (
                 <p className="mt-1 text-sm text-slate-400">

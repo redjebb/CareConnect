@@ -1,7 +1,8 @@
-# CareConnect  
+# Doorward  
+*(formerly CareConnect)*  
 ### Social Patronage & Logistics Platform
 
-CareConnect is a modern **Progressive Web App (PWA)** designed to digitize and optimize *Home Social Patronage* services.  
+Doorward is a modern **Progressive Web App (PWA)** designed to digitize and optimize *Home Social Patronage* services.  
 It bridges the gap between administration and field drivers, ensuring real-time coordination and secure data management.
 
 ---

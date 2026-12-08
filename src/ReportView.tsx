@@ -1,5 +1,5 @@
 /*
- * CareConnect - Платформа за Домашен Социален Патронаж
+ * Doorward - Платформа за Домашен Социален Патронаж
  * Copyright (C) 2026 Адам Биков , Реджеб Туджар
  *
  * This program is free software: you can redistribute it and/or modify
@@ -140,7 +140,7 @@ const ReportView: React.FC<ReportViewProps> = ({ clients, drivers }) => {
             </table>
             
              <p style={{ marginTop: '40pt', fontSize: '10pt', color: '#6B7280', borderTop: '1px solid #eee', paddingTop: '10pt' }}>
-                Този документ е автоматично генериран от системата CareConnect.
+                Този документ е автоматично генериран от системата Doorward.
             </p>
         </div>
     );

@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// CareConnect security model
+// Doorward security model
 // ---------------------------------------------------------------------------
 // Every signed-in user must own a profile document users/{uid}. That document
 // is the single source of truth for authorization (role + driverId) and it

@@ -1,5 +1,5 @@
     /*
- * CareConnect - Платформа за Домашен Социален Патронаж
+ * Doorward - Платформа за Домашен Социален Патронаж
  * Copyright (C) 2026 Адам Биков , Реджеб Туджар
  *
  * This program is free software: you can redistribute it and/or modify

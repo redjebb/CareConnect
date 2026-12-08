@@ -1,5 +1,5 @@
   /*
-  * CareConnect - Платформа за Домашен Социален Патронаж
+  * Doorward - Платформа за Домашен Социален Патронаж
   * Copyright (C) 2026 Адам Биков , Реджеб Туджар
   *
   * This program is free software: you can redistribute it and/or modify
@@ -31,6 +31,7 @@
   import { getFriendlyErrorMessage } from '../services/authService';
   import { LogOut, LayoutDashboard, Users, Truck, ShieldCheck, Database, CalendarDays, FileText, BarChart3 } from 'lucide-react';
   import AnalyticsPanel from '../components/AnalyticsPanel';
+  import BrandMark from '../components/BrandMark';
   import type { Driver, ClientRegistryEntry } from '../types';
   import GlobalMonthlyReportModal from '../components/GlobalMonthlyReportModal';
 
@@ -138,11 +139,11 @@
               <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="flex h-16 items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-600 text-white shadow-lg shadow-blue-200">
-                      <LayoutDashboard className="w-5 h-5" />
+                    <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0E1A33] shadow-lg shadow-slate-300">
+                      <BrandMark className="w-7 h-7" />
                     </div>
                     <div>
-                      <h1 className="text-base font-black text-slate-900 leading-tight">CareConnect</h1>
+                      <h1 className="text-base font-black text-slate-900 leading-tight">Doorward</h1>
                       <p className="text-[10px] font-bold text-blue-600 uppercase tracking-widest">Админ Панел</p>
                     </div>
                   </div>
@@ -349,7 +350,7 @@
             <div className="max-w-4xl mx-auto border border-gray-400 p-10">
               <div className="flex justify-between border-b-2 border-black pb-4 mb-6 uppercase text-sm font-bold">
                 <div>
-                  <p>Община CareConnect</p>
+                  <p>Doorward · социален патронаж</p>
                   <p>Домашен Социален Патронаж</p>
                 </div>
                 <div className="text-right">
